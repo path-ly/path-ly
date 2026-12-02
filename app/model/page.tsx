@@ -104,8 +104,20 @@ export default function ModelPage() {
                 <div id={`tool-content-${num}`} role="region" aria-labelledby={`tool-${num}`} className="toolbox-body" style={{ background: accent ? "var(--terra-faint)" : "var(--sage-faint)", border:`1.5px solid ${accent ? "rgba(196,114,122,0.3)" : "rgba(42,122,110,0.3)"}`, borderTop:"none", borderRadius:"0 0 var(--radius-card) var(--radius-card)", padding:"28px 32px" }}>
 
                   {/* Description */}
-                  <p style={{ fontFamily:"var(--font-hebrew)", fontSize:"16px", color:"var(--charcoal-soft)", lineHeight:1.9, marginBottom:"24px" }}>
+                  <p style={{ fontFamily:"var(--font-hebrew)", fontSize:"16px", color:"var(--charcoal-soft)", lineHeight:1.9, marginBottom:"16px" }}>
                     {desc}
+                  </p>
+
+                  {/* Link to the tool's dedicated page */}
+                  <p style={{ margin:"0 0 24px" }}>
+                    <Link href={`/model/${slug}`} style={{
+                      display:"inline-flex", alignItems:"center", gap:"6px",
+                      background: accent ? "var(--terra-dark)" : "var(--sage-dark)", color:"#FFFFFF",
+                      fontFamily:"var(--font-hebrew)", fontSize:"14px", fontWeight:700,
+                      padding:"10px 20px", borderRadius:"var(--radius-pill)", textDecoration:"none",
+                    }}>
+                      לדף הכלי המלא: {title} ←
+                    </Link>
                   </p>
 
                   <div className="grid-tool-inner">
