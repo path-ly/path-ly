@@ -4,6 +4,7 @@ import Link from "next/link";
 import { TOOLS, getToolBySlug, getToolsBySlug } from "@/lib/tools-data";
 import SiteIcon from "@/components/SiteIcon";
 import YouTubeShort from "@/components/YouTubeShort";
+import MarakTechnique from "@/components/MarakTechnique";
 import { LIBRARY_ARTICLES } from "@/lib/library-articles";
 
 /** Library article titles by slug (short form: text before the first colon) */
@@ -311,6 +312,28 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </div>
             ))}
           </div>
+
+          {/* Practice technique (e.g. מר״ק — active listening) */}
+          {tool.practiceTechnique === "marak" && (
+            <div
+              className="tool-page-card"
+              style={{
+                background: "#FFFFFF",
+                borderRadius: "var(--radius-card-lg)",
+                padding: "36px 40px",
+                boxShadow: "var(--shadow-card)",
+                border: "1px solid var(--border)",
+                marginBottom: "32px",
+              }}
+            >
+              <MarakTechnique
+                crossLink={{
+                  href: "/library/active-listening-marak",
+                  label: "למאמר המלא: איך להקשיב לילדים בלי להיבהל, לשפוט או למהר לתת עצות",
+                }}
+              />
+            </div>
+          )}
 
           {/* Real-life Example */}
           <div

@@ -18,6 +18,8 @@ export interface Tool {
   mayaVideo?: { id: string; title: string };
   /** 1–2 library article slugs on the same topic, shown on the toolbox page and the tool page */
   relatedArticles?: string[];
+  /** Practice technique block rendered on the tool page right after the tips (e.g. "marak" — active listening) */
+  practiceTechnique?: "marak";
   research: string;
   /** SEO-focused fields */
   seoTitle: string;
@@ -265,6 +267,7 @@ export const TOOLS: Tool[] = [
       { url: "https://www.youtube.com/watch?v=S_eO2KJHpMU", label: "קשר עם מתבגרים" },
     ],
     research: "Grolnick, W.S. & Ryan, R.M. (1989) — Parent Styles Associated with Children's Self-Regulation and Competence in School · מחקר שהוכיח כי אוטונומיה וקשר הורי תומך תורמים למוטיבציה פנימית יותר מאשר שליטה חיצונית.",
+    practiceTechnique: "marak",
     seoTitle: "זמן קסם | כלי #9 מארגז הכלים ההורי — מאיה פלטי",
     seoDescription: "10 דקות ביום שמשנות הכל. כלי זמן קסם בונה אמון, מפחית התנהגויות קשות ומחזק את הקשר ההורי.",
     seoKeywords: ["זמן איכות עם ילדים", "נוכחות הורית", "בניית אמון עם ילדים", "תשומת לב חיובית"],

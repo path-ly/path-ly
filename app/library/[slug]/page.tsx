@@ -4,6 +4,8 @@ import Link from "next/link";
 import { LIBRARY_ARTICLES, getLibraryArticleBySlug } from "@/lib/library-articles";
 import { getToolsBySlug } from "@/lib/tools-data";
 import SiteIcon from "@/components/SiteIcon";
+import MarakCard from "@/components/MarakCard";
+import MarakVideo from "@/components/MarakVideo";
 
 // Generate static params for all library article slugs
 export function generateStaticParams() {
@@ -278,6 +280,12 @@ export default async function LibraryArticlePage({ params }: { params: Promise<{
                 {section.heading}
               </h2>
 
+              {section.technique === "marak" && (
+                <div style={{ margin: "8px 0 28px" }}>
+                  <MarakCard headingAs="p" />
+                </div>
+              )}
+
               {section.body.map((p, pi) => (
                 <p
                   key={pi}
@@ -361,6 +369,17 @@ export default async function LibraryArticlePage({ params }: { params: Promise<{
                   </table>
                 </div>
               )}
+
+              {section.technique === "marak" && (
+                <>
+                  <MarakVideo />
+                  <p style={{ fontFamily: "var(--font-hebrew)", fontSize: "15px", fontWeight: 600, lineHeight: 1.8, margin: "24px 0 0" }}>
+                    <Link href="/model/magic-time#marak" style={{ color: "var(--sage-dark)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      לתרגול מר״ק בארגז הכלים ההורי: זמן קסם והקשבה פעילה ←
+                    </Link>
+                  </p>
+                </>
+              )}
             </div>
           ))}
 
@@ -419,6 +438,7 @@ export default async function LibraryArticlePage({ params }: { params: Promise<{
           )}
 
           {/* Summary */}
+          {article.summary.length > 0 && (
           <div
             className="tool-page-card"
             style={{
@@ -455,6 +475,7 @@ export default async function LibraryArticlePage({ params }: { params: Promise<{
               />
             ))}
           </div>
+          )}
 
           {article.bibliography && article.bibliography.length > 0 && (
           <div
