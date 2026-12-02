@@ -6,6 +6,7 @@ import SiteIcon, { CircledNumber } from "@/components/SiteIcon";
 import { EyeInEyeIcon, GrowthRulerIcon, FocusGoodIcon, CooperationIcon, PlantFromRockIcon } from "@/components/ToolIcons";
 import { TOOLS } from "@/lib/tools-data";
 import YouTubeShort from "@/components/YouTubeShort";
+import MarakTechnique from "@/components/MarakTechnique";
 import { LIBRARY_ARTICLES } from "@/lib/library-articles";
 
 /** Library article titles by slug (short form: text before the first colon) */
@@ -64,7 +65,7 @@ export default function ModelPage() {
             לחצו על כל כלי לפירוט מלא, מחקר תומך וקישורים רלוונטיים
           </p>
 
-          {TOOLS.map(({ num, icon, slug, title, accent, short, desc, tips, example, challenge, poem, poemLink, video, videoLabel, videos, mayaVideo, relatedArticles, research }) => (
+          {TOOLS.map(({ num, icon, slug, title, accent, short, desc, tips, example, challenge, poem, poemLink, video, videoLabel, videos, mayaVideo, relatedArticles, practiceTechnique, research }) => (
             <div key={num} id={`tool-${num}`} style={{ marginBottom:"12px" }}>
               <button
                 onClick={() => setOpenTool(openTool === num ? null : num)}
@@ -158,6 +159,18 @@ export default function ModelPage() {
                       )}
                     </div>
                   </div>
+
+                  {/* Practice technique (e.g. מר״ק — active listening) */}
+                  {practiceTechnique === "marak" && (
+                    <div style={{ background:"rgba(255,255,255,0.85)", borderRadius:"12px", padding:"24px 22px", border:"1px solid var(--border)", marginBottom:"16px" }}>
+                      <MarakTechnique
+                        crossLink={{
+                          href: "/library/active-listening-marak",
+                          label: "למאמר המלא: איך להקשיב לילדים בלי להיבהל, לשפוט או למהר לתת עצות",
+                        }}
+                      />
+                    </div>
+                  )}
 
                   {/* Maya's own video */}
                   {mayaVideo && (
