@@ -7,7 +7,13 @@ import SiteIcon from "@/components/SiteIcon";
  * Nothing loads from YouTube's player (and no YouTube cookies are set) until the
  * visitor presses play; then the privacy-enhanced youtube-nocookie player loads.
  */
-export default function YouTubeShort({ id, title, maxWidth = 280 }: { id: string; title: string; maxWidth?: number }) {
+export default function YouTubeShort({ id, title, maxWidth = 280, poster }: {
+  id: string;
+  title: string;
+  maxWidth?: number;
+  /** Optional local cover image (e.g. /video-posters/x.webp) instead of YouTube's auto thumbnail */
+  poster?: string;
+}) {
   const [playing, setPlaying] = useState(false);
 
   return (
@@ -34,18 +40,19 @@ export default function YouTubeShort({ id, title, maxWidth = 280 }: { id: string
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
+              src={poster ?? `https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
               alt=""
               loading="lazy"
               style={{ width: "100%", height: "100%", objectFit: "cover" }}
             />
             <span style={{
-              position: "absolute", top: "50%", left: "50%", transform: "translate(-50%, -50%)",
-              width: "64px", height: "64px", borderRadius: "50%", background: "rgba(158,79,88,0.92)",
+              /* lower third, so the play button never covers the speaker's face */
+              position: "absolute", bottom: "18%", left: "50%", transform: "translateX(-50%)",
+              width: "56px", height: "56px", borderRadius: "50%", background: "rgba(158,79,88,0.92)",
               color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center",
               boxShadow: "0 6px 20px rgba(0,0,0,0.3)",
             }}>
-              <SiteIcon name="play" size={28} />
+              <SiteIcon name="play" size={24} />
             </span>
           </button>
         )}

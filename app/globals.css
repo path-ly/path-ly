@@ -601,6 +601,18 @@ textarea:focus-visible,
 /* Section padding */
 .sec-hero   { padding: 140px 32px 80px; }
 .sec-std    { padding: 80px 32px 100px; }
+
+/* Toolbox (/model) hero: text beside the intro video on desktop, stacked on mobile */
+.model-hero      { padding: 120px 32px 56px; }
+.model-hero-grid { display: grid; grid-template-columns: minmax(0, 540px) auto; justify-content: center; gap: 56px; align-items: center; max-width: 860px; margin: 0 auto; text-align: right; }
+.model-hero-grid .divider-accent-center { margin: 0; }
+.model-hero-video { width: 240px; }
+@media (max-width: 768px) {
+  .model-hero      { padding: 100px 20px 40px !important; }
+  .model-hero-grid { grid-template-columns: 1fr; gap: 28px; text-align: center; }
+  .model-hero-grid .divider-accent-center { margin: 0 auto; }
+  .model-hero-video { width: 220px; margin: 0 auto; }
+}
 .sec-md     { padding: 80px 32px; }
 .sec-sm     { padding: 64px 32px; }
 .sec-cta    { padding: 100px 32px; }

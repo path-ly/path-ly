@@ -42,19 +42,23 @@ export default function ModelPage() {
   return (
     <>
       {/* Hero */}
-      <section className="sec-hero" style={{ background:"linear-gradient(150deg, #E8F2F0 0%, #F9F7F2 60%)", textAlign:"center" }}>
-        <span className="tag-sage" style={{ marginBottom:"20px", display:"inline-block" }}>הגישה המקורית</span>
-        <h1 style={{ fontFamily:"var(--font-serif)", fontSize:"clamp(38px,5.5vw,68px)", fontWeight:300, fontStyle:"italic", color:"var(--charcoal)", margin:"0 0 12px", letterSpacing:"-0.02em", maxWidth:"720px", marginLeft:"auto", marginRight:"auto" }}>
-          ארגז הכלים ההורי
-        </h1>
-        <p style={{ fontSize:"17px", color:"var(--charcoal-soft)", maxWidth:"580px", margin:"0 auto 8px", lineHeight:1.82, fontFamily:"var(--font-hebrew)" }}>
-          מודל פרקטי המשלב ניסיון עשיר עם מחקר תומך להורות חומלת ומדויקת יותר
-        </p>
-        <p style={{ fontSize:"14px", color:"var(--charcoal-muted)", fontFamily:"var(--font-hebrew)", marginBottom:"32px" }}>מאיה פלטי · פסיכולוגית חינוכית מומחית</p>
-        <div className="divider-accent-center" />
-        <div style={{ marginTop:"32px" }}>
-          <YouTubeShort id="5-nvf7FqUec" title="ארגז הכלים ההורי: 10 כלים להורות חומלת ומדויקת" maxWidth={300} />
-          <p style={{ fontSize:"13px", color:"var(--charcoal-muted)", fontFamily:"var(--font-hebrew)", margin:"10px 0 0" }}>מאיה מציגה את ארגז הכלים · דקה</p>
+      <section className="model-hero" style={{ background:"linear-gradient(150deg, #E8F2F0 0%, #F9F7F2 60%)" }}>
+        <div className="model-hero-grid">
+          <div>
+            <span className="tag-sage" style={{ marginBottom:"20px", display:"inline-block" }}>הגישה המקורית</span>
+            <h1 style={{ fontFamily:"var(--font-serif)", fontSize:"clamp(38px,5.5vw,64px)", fontWeight:300, fontStyle:"italic", color:"var(--charcoal)", margin:"0 0 12px", letterSpacing:"-0.02em" }}>
+              ארגז הכלים ההורי
+            </h1>
+            <p style={{ fontSize:"17px", color:"var(--charcoal-soft)", maxWidth:"520px", margin:"0 0 8px", lineHeight:1.82, fontFamily:"var(--font-hebrew)" }}>
+              מודל פרקטי המשלב ניסיון עשיר עם מחקר תומך להורות חומלת ומדויקת יותר
+            </p>
+            <p style={{ fontSize:"14px", color:"var(--charcoal-muted)", fontFamily:"var(--font-hebrew)", margin:"0 0 24px" }}>מאיה פלטי · פסיכולוגית חינוכית מומחית</p>
+            <div className="divider-accent-center" />
+          </div>
+          <div className="model-hero-video">
+            <YouTubeShort id="5-nvf7FqUec" title="ארגז הכלים ההורי: 10 כלים להורות חומלת ומדויקת" maxWidth={240} poster="/video-posters/model-intro.webp" />
+            <p style={{ fontSize:"13px", color:"var(--charcoal-muted)", fontFamily:"var(--font-hebrew)", margin:"10px 0 0", textAlign:"center" }}>מאיה מציגה את ארגז הכלים · דקה</p>
+          </div>
         </div>
       </section>
 
