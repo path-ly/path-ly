@@ -53,7 +53,6 @@ import {
   Wallet,
   Flag,
   Sprout,
-  MessagesSquare,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -118,7 +117,6 @@ const ICON_MAP: Record<string, LucideIcon> = {
   'wallet': Wallet,
   'flag': Flag,
   'sprout': Sprout,
-  'messages': MessagesSquare,
 };
 
 interface SiteIconProps {

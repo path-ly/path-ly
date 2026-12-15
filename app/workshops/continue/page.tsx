@@ -125,12 +125,13 @@ export default function ContinueWorkshopPage() {
               <span>הסדנה מיועדת באופן בלעדי להורים שכבר השלימו תהליך הדרכת הורים פרטנית בהנחייתי.</span>
             </p>
           </div>
+          {/* Photos: Helena Lopes and Judy Beth Morris on Unsplash (Unsplash License) */}
           <div className="cw-hero-art" aria-hidden="true">
             <div className="cw-hero-img cw-hero-img-main">
-              <Image src="/tool-03-playfulness.webp" alt="" fill priority sizes="(max-width:768px) 70vw, 340px" style={{ objectFit: "cover" }} />
+              <Image src="/workshop-hero-young.webp" alt="" fill priority sizes="(max-width:768px) 80vw, 420px" style={{ objectFit: "cover", objectPosition: "45% center" }} />
             </div>
             <div className="cw-hero-img cw-hero-img-side">
-              <Image src="/tool-08-resilience.webp" alt="" fill sizes="(max-width:768px) 40vw, 200px" style={{ objectFit: "cover" }} />
+              <Image src="/workshop-hero-teen.webp" alt="" fill sizes="(max-width:768px) 40vw, 220px" style={{ objectFit: "cover", objectPosition: "40% center" }} />
             </div>
           </div>
         </div>
@@ -160,7 +161,8 @@ export default function ContinueWorkshopPage() {
           <div className="cw-groups">
             <div className="cw-group-card">
               <div className="cw-group-img">
-                <Image src="/tool-03-playfulness.webp" alt="הורה וילד צעיר משחקים יחד" fill sizes="(max-width:768px) 100vw, 520px" style={{ objectFit: "cover", objectPosition: "center 40%" }} />
+                {/* Photo: Vitaly Gariev on Unsplash (Unsplash License) */}
+                <Image src="/workshop-group-young.webp" alt="הורה משחק עם ילד צעיר בבית" fill sizes="(max-width:768px) 100vw, 520px" style={{ objectFit: "cover", objectPosition: "center 35%" }} />
               </div>
               <div className="cw-group-body">
                 <span className="tag-sage" style={{ alignSelf: "flex-start" }}>עד גיל 7</span>
@@ -175,9 +177,9 @@ export default function ContinueWorkshopPage() {
             </div>
 
             <div className="cw-group-card">
-              {/* TODO(Maya): replace with an image of closeness and conversation between a parent and a teenager */}
-              <div className="cw-group-img cw-group-img-teen" aria-hidden="true">
-                <SiteIcon name="messages" size={72} />
+              <div className="cw-group-img">
+                {/* Photo: Vitaly Gariev on Unsplash (Unsplash License) */}
+                <Image src="/workshop-group-teen.webp" alt="אם קולעת את שיערה של בתה המתבגרת" fill sizes="(max-width:768px) 100vw, 520px" style={{ objectFit: "cover", objectPosition: "center 30%" }} />
               </div>
               <div className="cw-group-body">
                 <span className="tag-terra" style={{ alignSelf: "flex-start" }}>מגיל 10 ומעלה</span>
