@@ -195,7 +195,7 @@ export default function ContactPage() {
                   <option value="">בחרו סוג שירות</option>
                   <option value="zoom">הדרכת הורים (זום)</option>
                   <option value="clinic">הדרכת הורים (פרונטלי)</option>
-                  <option value="workshop">סדנת הורים</option>
+                  <option value="workshop">סדנת ההמשך ״ממשיכים לצמוח״</option>
                   <option value="training">הכשרה מקצועית</option>
                   <option value="other">אחר</option>
                 </select>
