@@ -97,33 +97,36 @@ export default function ServicesPage() {
                 </div>
               </div>
 
-              {/* Option 3: Workshop */}
+              {/* Option 3: Continuation workshop (graduates of individual parent coaching only) */}
               <div style={{ borderRadius:"var(--radius-card-lg)", overflow:"hidden", boxShadow:"var(--shadow-card)", display:"flex", flexDirection:"column", position:"relative", minHeight:"420px" }}>
-                <Image src="/service-training.webp" alt="סדנת הורים" fill style={{ objectFit:"cover", objectPosition:"center top" }} sizes="(max-width:768px) 100vw, 33vw" />
-                <div style={{ position:"absolute", inset:0, background:"linear-gradient(to top, rgba(30,30,30,0.95) 0%, rgba(30,30,30,0.75) 50%, rgba(30,30,30,0.15) 100%)" }} />
+                <Image src="/service-training.webp" alt="סדנת המשך קבוצתית להורים" fill style={{ objectFit:"cover", objectPosition:"center top" }} sizes="(max-width:768px) 100vw, 33vw" />
+                <div style={{ position:"absolute", inset:0, background:"linear-gradient(to top, rgba(30,30,30,0.96) 0%, rgba(30,30,30,0.88) 60%, rgba(30,30,30,0.45) 100%)" }} />
                 <div style={{ position:"relative", zIndex:1, padding:"32px 28px", marginTop:"auto", display:"flex", flexDirection:"column" }}>
-                  <div style={{ position:"absolute", top:"16px", right:"20px", background:"var(--terra)", color:"white", borderRadius:"var(--radius-pill)", padding:"4px 16px", fontFamily:"var(--font-hebrew)", fontSize:"12px", fontWeight:700, zIndex:2 }}>
-                    חדש!
+                  <div style={{ display:"flex", flexWrap:"wrap", gap:"6px", marginBottom:"10px" }}>
+                    <span style={{ background:"var(--terra)", color:"white", padding:"4px 14px", borderRadius:"var(--radius-pill)", fontSize:"12px", fontWeight:700, fontFamily:"var(--font-hebrew)" }}>חדש!</span>
+                    <span style={{ background:"rgba(196,114,122,0.5)", color:"white", padding:"4px 14px", borderRadius:"var(--radius-pill)", fontSize:"12px", fontWeight:700, fontFamily:"var(--font-hebrew)", border:"1px solid rgba(196,114,122,0.3)" }}>קבוצתי · סדנת המשך</span>
                   </div>
-                  <span style={{ display:"inline-block", marginBottom:"10px", alignSelf:"flex-start", background:"rgba(196,114,122,0.5)", color:"white", padding:"4px 14px", borderRadius:"var(--radius-pill)", fontSize:"12px", fontWeight:700, fontFamily:"var(--font-hebrew)", border:"1px solid rgba(196,114,122,0.3)" }}>קבוצתי</span>
-                  <h3 style={{ fontFamily:"var(--font-serif)", fontSize:"22px", fontWeight:600, color:"#F9F7F2", marginBottom:"8px" }}>סדנת הורים בזום</h3>
-                  <p style={{ fontFamily:"var(--font-hebrew)", fontSize:"14px", color:"rgba(249,247,242,0.85)", lineHeight:1.8, marginBottom:"16px" }}>
-                    סדנה קבוצתית להכרות מעמיקה עם ארגז הכלים ההורי. 12 מפגשים בזום, קבוצה אינטימית של 5–8 זוגות הורים.
+                  <h3 style={{ fontFamily:"var(--font-serif)", fontSize:"22px", fontWeight:600, color:"#F9F7F2", marginBottom:"8px", lineHeight:1.35 }}>ארגז הכלים ההורי: ממשיכים לצמוח</h3>
+                  <p style={{ fontFamily:"var(--font-hebrew)", fontSize:"14px", color:"rgba(249,247,242,0.85)", lineHeight:1.8, marginBottom:"14px" }}>
+                    סדנת המשך קבוצתית להעמקה, תרגול וביסוס הכלים של ארגז הכלים ההורי. מיועדת באופן בלעדי להורים שכבר השלימו תהליך הדרכת הורים פרטנית בהנחייתי.
                   </p>
-                  <div style={{ display:"flex", alignItems:"center", gap:"8px", marginBottom:"16px" }}>
+                  <div style={{ display:"flex", flexWrap:"wrap", gap:"6px", marginBottom:"14px" }}>
+                    {["הגיל הרך: עד גיל 7","גיל ההתבגרות: מגיל 10"].map(g => (
+                      <span key={g} style={{ background:"rgba(249,247,242,0.12)", border:"1px solid rgba(249,247,242,0.22)", color:"#F9F7F2", borderRadius:"var(--radius-pill)", padding:"3px 12px", fontFamily:"var(--font-hebrew)", fontSize:"12.5px" }}>{g}</span>
+                    ))}
+                  </div>
+                  <div style={{ display:"flex", alignItems:"baseline", gap:"8px", marginBottom:"6px" }}>
                     <span style={{ fontFamily:"var(--font-serif)", fontSize:"24px", fontWeight:600, color:"#F9F7F2" }}>₪1,200</span>
-                    <span style={{ fontFamily:"var(--font-hebrew)", fontSize:"13px", color:"rgba(249,247,242,0.6)" }}>/</span>
-                    <span style={{ fontFamily:"var(--font-serif)", fontSize:"24px", fontWeight:600, color:"#F9F7F2" }}>$400</span>
-                    <span style={{ fontFamily:"var(--font-hebrew)", fontSize:"13px", color:"rgba(249,247,242,0.6)" }}>לזוג</span>
+                    <span style={{ fontFamily:"var(--font-hebrew)", fontSize:"13px", color:"rgba(249,247,242,0.7)" }}>למשפחה עבור הסדרה כולה</span>
                   </div>
-                  <div style={{ fontFamily:"var(--font-hebrew)", fontSize:"13px", color:"rgba(249,247,242,0.65)", marginBottom:"20px", lineHeight:1.7 }}>
-                    12 מפגשים · 5–8 זוגות · בזום · בעברית
+                  <div style={{ fontFamily:"var(--font-hebrew)", fontSize:"13px", color:"rgba(249,247,242,0.7)", marginBottom:"20px", lineHeight:1.7 }}>
+                    12 מפגשים · אחת לשבועיים · בזום
                   </div>
-                  <a href="https://wa.me/972523930681?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%9E%D7%90%D7%99%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A1%D7%93%D7%A0%D7%AA%20%D7%94%D7%94%D7%95%D7%A8%D7%99%D7%9D" target="_blank" rel="noopener noreferrer" style={{ display:"inline-flex", alignItems:"center", justifyContent:"center", gap:"8px", background:"var(--terra)", color:"white", padding:"12px 24px", borderRadius:"var(--radius-pill)", fontFamily:"var(--font-hebrew)", fontWeight:700, fontSize:"14px", textDecoration:"none", transition:"background 200ms ease" }}
+                  <Link href="/workshops/continue" style={{ display:"inline-flex", alignItems:"center", justifyContent:"center", gap:"8px", background:"var(--terra)", color:"white", padding:"13px 24px", borderRadius:"var(--radius-pill)", fontFamily:"var(--font-hebrew)", fontWeight:700, fontSize:"15px", textDecoration:"none", boxShadow:"var(--shadow-button-terra)", transition:"background 200ms ease" }}
                     onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background="var(--terra-dark)"; }}
                     onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background="var(--terra)"; }}>
-                    <SiteIcon name="dot" size={14} /> לפרטים והרשמה
-                  </a>
+                    <SiteIcon name="sprout" size={16} /> לפרטים והצטרפות לסדנת ההמשך
+                  </Link>
                 </div>
               </div>
             </div>
@@ -175,7 +178,12 @@ export default function ServicesPage() {
             },
             {
               q:"כמה עולה פגישה?",
-              a:"פגישה בודדת (זום או פרונטלית) עולה ₪400 / $130. סדנה קבוצתית של 12 מפגשים — ₪1,200 / $400 לזוג. פגישת ייעוץ ראשונה (15 דקות) ללא עלות.",
+              a:"פגישה בודדת (זום או פרונטלית) עולה ₪400 / $130. סדנת ההמשך הקבוצתית ״ממשיכים לצמוח״ (12 מפגשים) עולה 1,200 ₪ למשפחה עבור הסדרה כולה. פגישת ייעוץ ראשונה (15 דקות) ללא עלות.",
+            },
+            {
+              q:"מי יכול להצטרף לסדנה הקבוצתית?",
+              a:"סדנת ההמשך ״ארגז הכלים ההורי: ממשיכים לצמוח״ מיועדת באופן בלעדי להורים שכבר השלימו תהליך הדרכת הורים פרטנית בהנחייתי, באופן פרטי או במסגרת מימון של מועצה אזורית או גוף אחר. הסדנה כוללת 12 מפגשים בזום, אחת לשבועיים, בקבוצה של 6 עד 10 משפחות (עד 12 משתתפים בפועל), בשתי קבוצות גיל: הגיל הרך והילדות המוקדמת (עד גיל 7) וגיל ההתבגרות (מגיל 10 ומעלה). הורים לילדים בגילאי 8 ו־9 מוזמנים לבחור את הקבוצה המתאימה להם.",
+              link:{ href:"/workshops/continue", label:"לפרטים והצטרפות לסדנת ההמשך" },
             },
             {
               q:"האם ניתן לקיים תהליך משמעותי גם מרחוק?",
@@ -185,10 +193,15 @@ export default function ServicesPage() {
               q:"מה ההבדל בין טיפול פסיכולוגי להדרכת הורים?",
               a:"הדרכת הורים מעשית יותר — עובדים על כלים, תגובות ומבנה היחסים עם הילד. טיפול פסיכולוגי מתמקד בעיבוד רגשי עמוק ודפוסים פנימיים. לפעמים שניהם נדרשים, ואני אעזור לכם להבין מה מתאים.",
             },
-          ].map(({ q, a }, i) => (
+          ].map(({ q, a, link }: { q: string; a: string; link?: { href: string; label: string } }, i) => (
             <div key={i} className="card" style={{ padding:"28px 32px", marginBottom:"14px" }}>
               <h3 style={{ fontFamily:"var(--font-hebrew)", fontSize:"16px", fontWeight:600, color:"var(--charcoal)", marginBottom:"12px" }}>{q}</h3>
               <p style={{ fontFamily:"var(--font-hebrew)", fontSize:"15px", color:"var(--charcoal-soft)", lineHeight:1.82, margin:0 }}>{a}</p>
+              {link && (
+                <Link href={link.href} style={{ display:"inline-block", marginTop:"12px", fontFamily:"var(--font-hebrew)", fontSize:"14px", fontWeight:600, color:"var(--sage-dark)", textDecoration:"none", borderBottom:"1px dotted var(--sage)" }}>
+                  {link.label}
+                </Link>
+              )}
             </div>
           ))}
         </div>

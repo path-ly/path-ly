@@ -50,6 +50,9 @@ import {
   Clipboard,
   Info,
   ExternalLink,
+  Wallet,
+  Flag,
+  Sprout,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -111,6 +114,9 @@ const ICON_MAP: Record<string, LucideIcon> = {
   'dot': CircleDot,
   'info': Info,
   'external-link': ExternalLink,
+  'wallet': Wallet,
+  'flag': Flag,
+  'sprout': Sprout,
 };
 
 interface SiteIconProps {
