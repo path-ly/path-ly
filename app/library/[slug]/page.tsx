@@ -6,6 +6,7 @@ import { getToolsBySlug } from "@/lib/tools-data";
 import SiteIcon from "@/components/SiteIcon";
 import MarakCard from "@/components/MarakCard";
 import MarakVideo from "@/components/MarakVideo";
+import CuriousInquiryDiagram from "@/components/CuriousInquiryDiagram";
 
 // Generate static params for all library article slugs
 export function generateStaticParams() {
@@ -346,6 +347,22 @@ export default async function LibraryArticlePage({ params }: { params: Promise<{
                   ))}
                 </div>
               )}
+
+              {section.afterList && section.afterList.map((p, pi) => (
+                <p
+                  key={`after-${pi}`}
+                  style={{
+                    fontFamily: "var(--font-hebrew)",
+                    fontSize: "15px",
+                    color: "var(--charcoal-soft)",
+                    lineHeight: 1.9,
+                    margin: pi === section.afterList!.length - 1 ? "8px 0 0" : "8px 0 14px",
+                  }}
+                  dangerouslySetInnerHTML={{ __html: p }}
+                />
+              ))}
+
+              {section.diagram === "curious-inquiry" && <CuriousInquiryDiagram />}
 
               {section.table && (
                 <div style={{ overflowX: "auto", marginTop: (section.body.length || section.list) ? "16px" : 0 }}>
