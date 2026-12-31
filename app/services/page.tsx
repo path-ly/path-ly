@@ -135,7 +135,7 @@ export default function ServicesPage() {
           {/* ══════════════════════════════════════════════════════
               2. B2B — PROFESSIONAL TRAINING (no pricing)
               ══════════════════════════════════════════════════════ */}
-          <div style={{ borderRadius:"var(--radius-card-lg)", overflow:"hidden", boxShadow:"var(--shadow-float)", position:"relative", minHeight:"400px" }}>
+          <div id="professional-training" style={{ scrollMarginTop:"88px", borderRadius:"var(--radius-card-lg)", overflow:"hidden", boxShadow:"var(--shadow-float)", position:"relative", minHeight:"400px" }}>
             <Image src="/service-training.webp" alt="הכשרות מקצועיות" fill style={{ objectFit:"cover", objectPosition:"center" }} sizes="100vw" />
             <div style={{ position:"absolute", inset:0, background:"linear-gradient(135deg, rgba(42,122,110,0.92) 0%, rgba(29,91,82,0.95) 100%)" }} />
             <div className="b2b-inner" style={{ position:"relative", zIndex:1, padding:"64px" }}>
@@ -158,6 +158,11 @@ export default function ServicesPage() {
                 <Link href="/contact" style={{ display:"inline-flex", alignItems:"center", gap:"8px", background:"var(--terra)", color:"white", padding:"13px 28px", borderRadius:"var(--radius-pill)", fontFamily:"var(--font-hebrew)", fontWeight:700, fontSize:"14px", textDecoration:"none" }}>
                   צרו קשר להצעה מותאמת
                 </Link>
+                <p style={{ marginTop:"18px", fontFamily:"var(--font-hebrew)", fontSize:"14px" }}>
+                  <Link href="/library/adhdquiz/professionals" style={{ color:"#F9F7F2", textDecoration:"underline", textUnderlineOffset:"3px" }}>
+                    שאלון ידע לאנשי מקצוע: הפרעת קשב, בין מיתוסים למחקר
+                  </Link>
+                </p>
               </div>
             </div>
             </div>

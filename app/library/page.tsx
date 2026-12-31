@@ -293,6 +293,14 @@ const MANUAL_ITEMS: LibraryItem[] = [
     youtubeId:"u-NbsBlQRZ4",
     link:"/library/adolescent_boundaries_autonomy", linkLabel:"למאמר: גבולות בגיל ההתבגרות",
   },
+  {
+    id:22, type:"article", categories:["לקויות למידה וקשב ועיכוב התפתחותי"],
+    title:"בחן את עצמך: מה באמת ידוע על הפרעת קשב?", creator:"מאיה פלטי",
+    tag:"הפרעת קשב ADHD", emoji:"brain",
+    excerpt:"שאלון ידע בשתי גרסאות: 20 היגדים להורים ו 25 היגדים לאנשי מקצוע. מה מיתוס, מה נתמך במחקר, ומה עדיין נמצא בבדיקה?",
+    accentColor:"sage", isMine:true,
+    link:"/library/adhdquiz", linkLabel:"לשאלון",
+  },
 ];
 
 const ARTICLE_ITEMS: LibraryItem[] = LIBRARY_ARTICLES.map((a, idx) => ({

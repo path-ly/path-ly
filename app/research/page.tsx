@@ -379,6 +379,12 @@ export default function ResearchPage() {
               </div>
             </div>
           ))}
+
+          <p style={{ textAlign:"center", fontFamily:"var(--font-hebrew)", fontSize:"15px" }}>
+            <Link href="/library/adhdquiz/professionals" style={{ color:"var(--sage-dark)", fontWeight:600, textDecoration:"underline", textUnderlineOffset:"3px" }}>
+              שאלון ידע לאנשי מקצוע: הפרעת קשב, בין מיתוסים למחקר
+            </Link>
+          </p>
         </div>
       </section>
 
