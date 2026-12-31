@@ -40,6 +40,8 @@ export interface LibraryArticle {
   excerpt?: string;
   /** Opening paragraphs before the first H2 */
   intro: string[];
+  /** Optional pointer to a related tool, rendered between the intro and the first section */
+  introLink?: { text: string; linkText: string; href: string };
   sections: LibrarySection[];
   /** Optional heading override for the reflection-questions box (defaults to "שאלות להתבוננות") */
   reflectionHeading?: string;
@@ -1334,6 +1336,11 @@ export const LIBRARY_ARTICLES: LibraryArticle[] = [
       "דוגמאות: לוח בוקר במקום לזכור שש פעולות, טיימר במקום להרגיש זמן, סל ליד הדלת במקום לזכור איפה מניחים את התיק, הוראה אחת במקום רצף של ארבע.",
       "ה CDC ממליץ כיום להורים לילדים עם ADHD על: 1.שגרות קבועות. 2. פירוק משימות מורכבות לשלבים קטנים = הוראות קצרות וברורות. 3. הפחתת מסיחים ושימוש בהמחשות. 4. שימוש ביעדים ובחיזוקים 5. מתן מקום לפעילות גופנית."
     ],
+    "introLink": {
+      "text": "כמה ממה שאנחנו יודעים על הפרעת קשב מבוסס באמת על מחקר?",
+      "linkText": "נסו את שאלון הידע להורים.",
+      "href": "/library/adhdquiz/parents"
+    },
     "sections": [
       {
         "heading": "איך זה נראה בבית?",

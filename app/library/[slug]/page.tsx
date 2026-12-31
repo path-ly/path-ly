@@ -254,6 +254,13 @@ export default async function LibraryArticlePage({ params }: { params: Promise<{
             ))}
           </div>
 
+          {article.introLink && (
+            <p style={{ background: "var(--sage-faint)", border: "1px solid rgba(42,122,110,0.2)", borderRadius: "var(--radius-card)", padding: "16px 22px", marginBottom: "32px", fontFamily: "var(--font-hebrew)", fontSize: "15px", lineHeight: 1.8, color: "var(--charcoal-soft)" }}>
+              {article.introLink.text}{" "}
+              <Link href={article.introLink.href} style={{ color: "var(--sage-dark)", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "3px" }}>{article.introLink.linkText}</Link>
+            </p>
+          )}
+
           {/* Sections */}
           {article.sections.map((section, si) => (
             <div

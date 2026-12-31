@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { TOOLS } from "@/lib/tools-data";
 import { LIBRARY_ARTICLES } from "@/lib/library-articles";
+import { QUIZ_BASE, QUIZ_VERSIONS } from "@/lib/quiz/versions";
 
 const BASE_URL = "https://www.path-ly.com";
 
@@ -82,5 +83,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticPages, ...toolPages, ...articlePages];
+  const quizPages: MetadataRoute.Sitemap = [QUIZ_BASE, ...Object.values(QUIZ_VERSIONS).map((v) => v.path)].map((path) => ({
+    url: `${BASE_URL}${path}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...staticPages, ...toolPages, ...articlePages, ...quizPages];
 }
